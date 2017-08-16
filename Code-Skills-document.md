@@ -1,2 +1,2 @@
-- web worker
+- [web worker](https://github.com/nanzhangren/code-skills/wiki/web-worker)
 - Promise
